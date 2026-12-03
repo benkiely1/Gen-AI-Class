@@ -25,7 +25,7 @@ The AI is simulated (Wizard of Oz). See [AI role and status](#ai-role-and-status
 
 ## Demo Video
 
-**[Watch on Google Drive](https://drive.google.com/file/d/1crTWNt7sK6L89wRWSatYoDzESYRnN4vc/view?usp=sharing)** (shared with Emelia Hughes and Samuel Huang). The checkpoint video is reused unchanged. Speaking notes: [demo-script.md](demo-script.md).
+**[Watch on Google Drive](https://drive.google.com/file/d/1crTWNt7sK6L89wRWSatYoDzESYRnN4vc/view?usp=sharing)** (shared with Emelia Hughes and Samuel Huang). The checkpoint video is reused unchanged.
 
 ## What is in this repository
 
@@ -38,7 +38,6 @@ The AI is simulated (Wizard of Oz). See [AI role and status](#ai-role-and-status
 | Revision documentation: priority improvements, response to peer feedback, test cases, before-and-after, interpretation, risk response, limitations, next priorities | [revision.md](revision.md) |
 | Test screenshots | [`evidence/`](evidence/) |
 | AI-use disclosure | [ai-use-disclosure.md](ai-use-disclosure.md) |
-| Demo speaking notes | [demo-script.md](demo-script.md) |
 
 ## The central task
 
