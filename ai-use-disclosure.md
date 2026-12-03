@@ -4,7 +4,7 @@ Back to the [README](README.md).
 
 ## Update for the final submission (December 2026)
 
-The prototype, tests and demo video are unchanged from the checkpoint, and the disclosure below still describes that work. For the final submission I also used **Claude (Anthropic)** to draft the [final PRD](prd-final.md), the [implementation and ethics write-up](implementation-ethics.md), the README updates, and my one-minute pitch and slide. Claude worked from my existing README, revision notes and test results, and checked the two cited sources. I reviewed and edited the drafts, and the decisions, experience and judgments described in them are my own.
+The prototype, tests and demo video are unchanged from the checkpoint, and the disclosure below still describes that work. For the final submission n I also used **Claude (Anthropic)** to help draft and edit the [final PRD](prd-final.md), the [implementation and ethics write-up](implementation-ethics.md), the README updates, and my one-minute pitch and slide. I have really enjoyed using Claude Voice throughout this course and it's my first experience with it. I'm a very a bad typer so I love being able to speak to Claude and help it draft to Github and I can iterate based off of that.  Claude worked from my original README, revision notes and test results, and checked the two cited sources. I reviewed and edited the drafts, and the decisions, experience and judgments described in them are my own.
 
 ## Tools used
 
