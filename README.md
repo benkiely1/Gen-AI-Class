@@ -12,19 +12,32 @@ No sign-in is needed. Pick an area, describe an idea (or tap an example), and pr
 
 The AI is simulated (Wizard of Oz). See [AI role and status](#ai-role-and-status). Use sample information only.
 
+## Final project
+
+| Component | Where |
+| --- | --- |
+| **Final PRD** | [prd-final.md](prd-final.md) |
+| **Implementation and ethics write-up** | [implementation-ethics.md](implementation-ethics.md) |
+| Prototype, code and assets (checkpoint version, unchanged) | [`index.html`](index.html), [live link](https://benkiely1.github.io/Gen-AI-Class/), [`v1/index.html`](v1/index.html) |
+| Tests and feedback | [Test table](revision.md#3-evaluation), [peer feedback response](revision.md#2-response-to-peer-feedback), [before-and-after](revision.md#before-and-after-a-vague-idea), [screenshots](evidence/) |
+| AI-use disclosure | [ai-use-disclosure.md](ai-use-disclosure.md) |
+| Demo video | [Google Drive](https://drive.google.com/file/d/1crTWNt7sK6L89wRWSatYoDzESYRnN4vc/view?usp=sharing) |
+
 ## Demo Video
 
-**Draft demo video: [watch on Google Drive](https://drive.google.com/file/d/1crTWNt7sK6L89wRWSatYoDzESYRnN4vc/view?usp=sharing)** (shared with Emelia Hughes and Samuel Huang). Speaking notes: [demo-script.md](demo-script.md).
+**[Watch on Google Drive](https://drive.google.com/file/d/1crTWNt7sK6L89wRWSatYoDzESYRnN4vc/view?usp=sharing)** (shared with Emelia Hughes and Samuel Huang). The checkpoint video is reused unchanged. Speaking notes: [demo-script.md](demo-script.md).
 
 ## What is in this repository
 
 | Component | Where |
 | --- | --- |
-| Current prototype (revision) | [`index.html`](index.html) |
+| Final PRD | [prd-final.md](prd-final.md) |
+| Implementation and ethics write-up | [implementation-ethics.md](implementation-ethics.md) |
+| Current prototype (checkpoint revision, submitted unchanged) | [`index.html`](index.html) |
 | First working slice, kept for comparison | [`v1/index.html`](v1/index.html) |
 | Revision documentation: priority improvements, response to peer feedback, test cases, before-and-after, interpretation, risk response, limitations, next priorities | [revision.md](revision.md) |
 | Test screenshots | [`evidence/`](evidence/) |
-| Draft AI-use disclosure | [ai-use-disclosure.md](ai-use-disclosure.md) |
+| AI-use disclosure | [ai-use-disclosure.md](ai-use-disclosure.md) |
 | Demo speaking notes | [demo-script.md](demo-script.md) |
 
 ## The central task
@@ -54,7 +67,7 @@ Details, peer feedback and evidence are in [revision.md](revision.md).
 | SOP check and quoted clauses | **Simulated.** Sample SOP numbers and invented clause text. |
 | GMP-conflict detection | **Simulated.** A keyword list. |
 | Sending to leadership or QA, saving cases | **Not built.** Sending shows a confirmation only. |
-| Live model reading a real SOP library | **Planned** for the final project. |
+| Live model reading a real SOP library | **Planned.** Not built; the next priority (see the [final PRD](prd-final.md#7-limitations-and-next-priorities)). |
 
 ## Test results (summary)
 

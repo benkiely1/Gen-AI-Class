@@ -1,6 +1,10 @@
-# AI-Use Disclosure (draft)
+# AI-Use Disclosure
 
 Back to the [README](README.md).
+
+## Update for the final submission (December 2026)
+
+The prototype, tests and demo video are unchanged from the checkpoint, and the disclosure below still describes that work. For the final submission I also used **Claude (Anthropic)** to draft the [final PRD](prd-final.md), the [implementation and ethics write-up](implementation-ethics.md), the README updates, and my one-minute pitch and slide. Claude worked from my existing README, revision notes and test results, and checked the two cited sources. I reviewed and edited the drafts, and the decisions, experience and judgments described in them are my own.
 
 ## Tools used
 
